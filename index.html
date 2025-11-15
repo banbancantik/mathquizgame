@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Math Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <h1>Quick Math</h1>
+        
+        <div id="timer-container">
+            Time: <span id="time-left">60</span>s
+        </div>
+
+        <div id="score-container">
+            Score: <span id="score">0</span>
+        </div>
+
+        <div id="question-container">
+            <span id="question">Loading...</span>
+        </div>
+
+        <div id="answer-container">
+            <input type="number" id="answer-input" placeholder="Enter your answer" autocomplete="off">
+            <button id="submit-btn">Submit</button>
+        </div>
+
+        <div id="feedback-container">
+            <span id="feedback">&nbsp;</span> 
+        </div>
+    </div>
+
+    <div id="game-over-container" class="hide">
+        <h2>Time's Up!</h2>
+        <p>Your Final Score: <span id="final-score">0</span></p>
+        <button id="restart-btn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

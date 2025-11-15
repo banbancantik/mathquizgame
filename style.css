@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+#timer-container {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+#time-left {
+    font-weight: bold;
+    color: #333;
+}
+
+.timer-low {
+    color: #dc3545;
+}
+
+#question-container {
+    font-size: 4rem; 
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+#score-container {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+#score {
+    font-weight: bold;
+    color: #007bff;
+}
+
+#answer-input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    font-size: 1.2rem;
+    text-align: center;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+#submit-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.2rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#submit-btn:hover {
+    background-color: #0056b3;
+}
+
+#feedback-container {
+    margin-top: 1rem;
+    height: 24px; /* Prevents layout shift */
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Feedback classes */
+.correct {
+    color: #28a745;
+}
+
+.wrong {
+    color: #dc3545;
+}
+
+/* Utility class to hide elements */
+.hide {
+    display: none;
+}
+
+/* Game Over Screen Styling */
+#game-over-container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+#game-over-container h2 {
+    color: #dc3545;
+}
+
+#game-over-container p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+#final-score {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+#restart-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.2rem;
+    background-color: #28a745; /* Green color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#restart-btn:hover {
+    background-color: #218838;
+}
